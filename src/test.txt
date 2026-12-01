@@ -1,0 +1,70 @@
+THREE MOST IMPORTANT TOPICS:-
+1. Web Application
+2. UI
+3. UX
+
+
+
+WEB APPLICATION :- 
+A web application is a website that allows users to interact with it and perform different tasks. 
+It works through a web browser and can be used for activities like online shopping, registration, 
+banking, and managing information.
+
+SUMMARY:- 
+Runs on a web browser. Allows user interaction. React helps to create interactive user interfaces for web applications.
+
+
+UI(User Interface):-
+UI is the visual part of a website or application that users can see and interact with. 
+It includes buttons, menus, text, images, forms, and layouts. A good UI makes an 
+application clear, attractive, and easy to use.
+
+SUMMARY:- 
+Focuses on appearance and layout. Makes interaction simple.
+React uses components to build reusable UI elements
+
+
+UX():-
+UX is the overall experience a person gets while using a website or application. 
+It focuses on how easily users can understand, navigate, and complete their tasks. 
+Good UX makes an application simple, smooth, useful, and comfortable to use.
+
+SUMMARY:- 
+Focuses on user satisfaction.Improves accessibility and usability.
+
+
+REACT:-
+React is a JavaScript library used to build interactive and dynamic user interfaces. 
+It helps developers create websites by updating the UI whenever data changes. It makes 
+web development easier, faster and more organised.
+
+SUMMARY:-
+avaScript library for building UI.Used to create dynamic websites.Makes code reusable and manageable.
+
+
+COMPONENTS:- 
+Components are small, independent and reusable parts of a React application. They help 
+divide a webpage into smaller sections, making the code easier to write, understand and maintain. 
+For example, Navbar, Footer, Header and Login Form.
+
+SUMMARY:-
+Components are reusable building blocks of React.omponents help organise code.They can be reused multiple times.
+Components can be combined to create a complete webpage.
+
+
+PROPS:- 
+Props (Properties) are used to pass data from one component to another in React. 
+They allow parent components to send information to child components. Props are read-only, 
+which means child components cannot directly change them.
+
+SUMMARY:-
+Props stands for Properties.Data flows from parent to child.
+
+
+STATE:-
+State is an object or variable used to store and manage data inside a React component. 
+When the state changes, React automatically updates the user interface. It helps create 
+interactive and dynamic websites.
+
+SUMMARY:-
+State stores data inside a component.Used to manage changing data.
